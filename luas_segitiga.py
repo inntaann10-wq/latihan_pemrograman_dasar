@@ -1,5 +1,9 @@
-alas = 20
-tinggi = 4
-luas = 0.5 * alas * tinggi
+# if and
+x =3
+if  (x % 2 == 1) and (x == 3):
+    print("x adalah bilangan ganjil")
 
-print("luas segitiga=", luas)
+
+x = 3
+if (x % 2 == 1) and (x == 3):
+    print("x adalah bilangan ganjil")
