@@ -1,4 +1,3 @@
-
 # 1. Dictionary hasil ujian hari pertama
 hasil_ujian = {
     "Mady" : 8,
@@ -30,10 +29,9 @@ print("Hasil Setelah Remedial:")
 for nama, nilai in hasil_ujian.items():
     print(nama, "=", nilai)
 
-# 5. Menampilkan nilai lebih dari sama dengan 8
-print("Mahasiswa dengan Nilai >= 8:")
+# 5. Menampilkan nilai diatas 8
+print("Mahasiswa dengan Nilai diatas 8:")
 for nama, nilai in hasil_ujian.items():
     if nilai >= 8:
         print(nama, "=", nilai)
         
-
