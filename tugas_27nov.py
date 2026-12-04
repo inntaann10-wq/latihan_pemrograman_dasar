@@ -13,7 +13,7 @@ print("\nSetelah Jones ditambahkan:")
 print(penumpang)
 
 
-# C. Mengganti nama Anderson menjadi Grace
+# C. Mengganti nama Anderson menjadi Grace   
 indeks = penumpang.index("Anderson")
 penumpang[indeks] = "Grace"
 
